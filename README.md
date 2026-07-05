@@ -1,5 +1,6 @@
 # Titanic Survival Analysis (SQL)
 
+
 Analyzed **who survived the Titanic disaster and why**, using SQL on 891 passenger records.
 
 **Tools:** MySQL, Python (for charts)
@@ -12,7 +13,7 @@ Analyzed **who survived the Titanic disaster and why**, using SQL on 891 passeng
 
 ## Survival Overview
 
-![Titanic Survival Charts](titanic_charts.png)
+![Titanic Survival Charts](images_titanic_charts.png)
 
 *The charts show survival rates by gender, class, class+gender, and age group. The clearest pattern: gender mattered more than money — women in every class out-survived men, even 3rd-class women beat 1st-class men.*
 
